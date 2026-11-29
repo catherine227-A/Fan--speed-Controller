@@ -28,6 +28,6 @@ The temperature sensor measures the surrounding temperature and sends the readin
 Successfully implemented an automatic temperature-based fan speed control system.
 
 ## Developed By
--Catherine Shajan-B.Tech ECE
--Kaviya.R - B.Tech ECE
+- Catherine Shajan-B.Tech ECE
+- Kaviya.R - B.Tech ECE
 
